@@ -1,4 +1,3 @@
-# 00 - Minutes Session
 ## Date 
 03/02/2025
 
