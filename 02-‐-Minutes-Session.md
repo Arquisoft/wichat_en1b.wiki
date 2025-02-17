@@ -15,8 +15,9 @@
 - Write architecture decisions.
 - Write quality requirements.
 - Write risks and technical debts.
-- Define an annex with the functional requirements
-- Document the deployment of the aplication
+- Write the glossary of the documentation.
+- Define an annex with the functional requirements.
+- Document the deployment of the aplication.
 
 ## State of tasks
 - Write project introduction. Done
@@ -36,5 +37,6 @@ Assign each agreed term to each member of the group.
 - Architecture decisions -> Saúl Martín Fernández
 - Quality requirements -> Saúl Martín Fernández
 - Risks and technical debts -> Mario Orviz Viesca
+- Glossary -> Raul Antuña Suárez
 - Annex -> Fernando Sutil Fernández
 - Deployment -> Alberto Cuervo Arias
