@@ -10,7 +10,7 @@
 
 ## Agreements taken for next session
 - Generate a question from wikidata.
-- Game prototype.
+- Create game prototype.
 - Deploy the application.
 - Functional statistics service.
 
@@ -29,10 +29,19 @@
 - Create database schemas. Done.
 - Create question service. Done.
 - Create statistics service. Uncomplete.
-- Establish connection with wikidata. Uncomplete.
-- Retrieve questions. Uncomplete.
+- Build Question Service. Uncomplete.
 - Update Github Actions files and Docker file to support the new microservices. Uncomplete.
 
 ## Decisions taken
 Assign each agreed term to each member of the group.
-- 
+- Fix project stakeholders (add empathy) -> Raúl Antuña
+- Fix deployment view -> Alberto Cuervo
+- Build Question Service -> Mario Orviz & Alberto Cuervo
+- Create statistics service -> Raúl Antuña
+- Update Github Actions files and Docker file to support the new microservices -> Mario Orviz
+- Generate a question from wikidata
+- Create game prototype
+- Deploy the application
+- Functional statistics service
+
+
