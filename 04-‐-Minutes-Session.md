@@ -8,14 +8,19 @@
 - Saúl Martín Fernández
 - Fernando Sutil Fernández
 
-## Documentation review
-- 
-
 ## Agreements taken for next session
 - 
 
 
 ## State of tasks
+- Review and fix documentation
+- Create statistics service 
+- Create question service
+- Establish connection with wikidata
+- Retrieve questions
+- Create database schemas
+- Update Github Actions files and Docker file to support the new microservices
+- Fix api key exposure
 - Runtime view. Uncomplete
 - Building block view. Uncomplete
 - Define project stakeholders. Add empathy
@@ -23,12 +28,6 @@
 - Deployment View. Remove Wikidata Server and Empathy Server and add Statistics Service
 - Functional requirements. Move to section 1. Be more specific
 - Quality goals. Quality goals should be more specific. Reduce expected load to 20 simultaneous users
-- Glossary. Done
-- Self reports. Done
-- Cross-cutting concepts. Done
-- Solution strategy. Done
-- Quality requirements. Done
-- Risks and Technical Debts. Done
 - Annex. Remove functional requirements
 
 ## Decisions taken
