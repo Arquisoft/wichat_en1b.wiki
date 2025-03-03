@@ -25,13 +25,13 @@
 - Fix project stakeholders (add empathy). Uncomplete.
 - Fix deployment view (remove Wikidata Server and Empathy Server and add Statistics Service). Uncomplete.
 ### Other
-- Create statistics service. Uncomplete.
+- Fix api key exposure. Done.
+- Create database schemas. Done.
 - Create question service. Done.
+- Create statistics service. Uncomplete.
 - Establish connection with wikidata. Uncomplete.
 - Retrieve questions. Uncomplete.
-- Create database schemas. Done.
 - Update Github Actions files and Docker file to support the new microservices. Uncomplete.
-- Fix api key exposure. Done.
 
 ## Decisions taken
 Assign each agreed term to each member of the group.
