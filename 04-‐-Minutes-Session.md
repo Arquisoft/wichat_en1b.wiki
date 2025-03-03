@@ -16,13 +16,13 @@
 ## State of tasks
 ### Documentation
 - Fix runtime view. Done.
-- Fix building block view. Done
-- Define project stakeholders. Add empathy
-- Define architecture constraints. Include Github
-- Deployment View. Remove Wikidata Server and Empathy Server and add Statistics Service
-- Functional requirements. Move to section 1. Be more specific
-- Quality goals. Quality goals should be more specific. Reduce expected load to 20 simultaneous users
-- Annex. Remove functional requirements
+- Fix building block view. Done.
+- Fix project stakeholders (add empathy).
+- Fix architecture constraints. Done.
+- Fix deployment view (remove Wikidata Server and Empathy Server and add Statistics Service). Uncomplete.
+- Fix functional requirements (move to section 1 and be more specific). Done.
+- Fix quality goals (quality goals should be more specific and reduce expected load to 20 simultaneous users). 
+- Fix annex (remove functional requirements). Done.
 ### Other
 - Create statistics service 
 - Create question service
