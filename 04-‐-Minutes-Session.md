@@ -28,9 +28,10 @@
 - Fix api key exposure. Done.
 - Create database schemas. Done.
 - Create question service. Done.
+- Update Github Actions files. Done
 - Create statistics service. Uncomplete.
 - Build Question Service. Uncomplete.
-- Update Github Actions files and Docker file to support the new microservices. Uncomplete.
+- Docker file to support the new microservices. Uncomplete.
 
 ## Decisions taken
 Assign each agreed term to each member of the group.
@@ -38,10 +39,11 @@ Assign each agreed term to each member of the group.
 - Fix deployment view -> Alberto Cuervo
 - Build Question Service -> Mario Orviz & Alberto Cuervo
 - Create statistics service -> Raúl Antuña
-- Update Github Actions files and Docker file to support the new microservices -> Mario Orviz
-- Generate a question from wikidata
-- Create game prototype
-- Deploy the application
-- Functional statistics service
+- Docker file to support the new microservices -> Fernando Sutil
+
+- Generate a question from wikidata -> Alberto Cuervo
+- Create game prototype -> Fernando Sutil
+- Deploy the application -> Raúl Antuña
+- Functional statistics service -> Saúl Martín
 
 
