@@ -14,6 +14,7 @@
 - 
 
 ## State of tasks
+### Documentation
 - Fix runtime view. Done.
 - Fix building block view. Done
 - Define project stakeholders. Add empathy
@@ -22,6 +23,7 @@
 - Functional requirements. Move to section 1. Be more specific
 - Quality goals. Quality goals should be more specific. Reduce expected load to 20 simultaneous users
 - Annex. Remove functional requirements
+### Other
 - Create statistics service 
 - Create question service
 - Establish connection with wikidata
