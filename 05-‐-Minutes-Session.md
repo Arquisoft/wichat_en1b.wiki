@@ -12,6 +12,7 @@
 - Revise front-end tests.
 - Create game view.
 - Improve question service backend.
+- Create gateway for question service to communicate game view with question service.
 - Create front-end for statistics service.
 
 ## State of tasks
@@ -27,9 +28,10 @@
 ## Decisions taken
 Assign each agreed term to each member of the group.
 - Revise front-end tests -> Mario Orviz.
-- Create game view -> Mario Orviz.
-- Improve question service backend.
-- Create front-end for statistics service.
+- Create game view -> Mario Orviz & Raúl Antuña.
+- Improve question service backend -> Alberto Cuervo.
+- Create gateway for question service to communicate game view with question service -> Fernando Sutil.
+- Create front-end for statistics service -> Saúl Martín.
 
 
 
