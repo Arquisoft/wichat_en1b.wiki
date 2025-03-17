@@ -1,14 +1,14 @@
-## Date 
+## 🕒 Date 
 17/03/2025
 
-## Participants
+## 👥 Participants
 - Raúl Antuña Suárez
 - Alberto Cuervo Arias
 - Mario Orviz Viesca
 - Saúl Martín Fernández
 - Fernando Sutil Fernández
 
-## Agreements taken for next session
+## ✅ Agreements taken for next session
 - Revise front-end tests.
     - Statistics service.
     - Webapp service.
@@ -21,7 +21,7 @@
 - Fix deployment.
 - Fix game mockup.
 
-## State of tasks
+## 📘 State of tasks
 
 ### Implementation
 - Revise front-end tests (IN PROGRESS).
@@ -33,7 +33,7 @@
 ### Docs
 - Include the cache system and LLM in the question view.
 
-## Decisions taken
+## 📊 Decisions taken
 Assign each agreed term to each member of the group.
 - Revise front-end tests.
     - Statistics service. -> Saúl Martín Fernández
