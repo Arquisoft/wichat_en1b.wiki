@@ -30,7 +30,7 @@
 - Start the LLM integration work (Backend) (DONE).
 - Create cached question system to generate questions faster (IN PROGRESS).
 - Improve question service backend to communicate with the cache (IN PROGRESS).
-- Fix the statistics service (DONE).
+- Fix the statistics service (IN PROGRESS).
 - Fix deployment (DONE).
 - Fix game mockup (IN PROGRESS).
 
