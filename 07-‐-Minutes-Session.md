@@ -15,6 +15,7 @@
     - Enhance home view.
     - Enhance nav bar.
     - Enhance statistics view.
+- Make the game more dynamic offering pre-established questions
 
 ## 📘 State of tasks
 
@@ -47,6 +48,7 @@ Assign each agreed term to each member of the group.
     - Enhance home view.
     - Enhance nav bar.
     - Enhance statistics view.
+- Make the game more dynamic offering pre-established questions
 
 ## 🚀 Future agreements
 - Fix diagrams in the docs.
