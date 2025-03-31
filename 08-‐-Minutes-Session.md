@@ -39,6 +39,8 @@
 ### Docs
 - Include the cache system and LLM in the question view (IN PROGRESS).
 - Revise docs to comply with project architecture (TODO).
+- Update README file (TODO).
+  - Watch command --w flag.
 
 
 ## 📊 Decisions taken
