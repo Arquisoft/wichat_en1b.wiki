@@ -49,3 +49,4 @@
 - Revise docs.
     - Fix diagrams in the docs.
 - Deploy the app.
+- Fix SonarCube coverage and code duplication checks.
