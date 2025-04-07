@@ -1,10 +1,8 @@
 ifndef::imagesdir[:imagesdir: ../images]
 
-= WIChat Database Schema Documentation
-:toc:
-:toclevels: 2
+# WIChat Database Schema Documentation
 
-== Key Specifications
+## Key Specifications
 
 - **Primary Keys:** All primary key fields (_id) use MongoDB’s native ObjectId.
 - **Date Fields:** Dates are stored as BSON Date objects.
@@ -12,9 +10,9 @@ ifndef::imagesdir[:imagesdir: ../images]
 - **Document Model:** Collections are separated for clarity.
 - **Referential Integrity:** References are maintained at the application level as MongoDB does not enforce foreign key constraints.
 
-== Collections and Fields
+## Collections and Fields
 
-=== User Collection
+### User Collection
 Stores user information, authentication data, and game statistics.
 
 [cols="2,3"]
@@ -46,7 +44,7 @@ Stores user information, authentication data, and game statistics.
 |Total number of incorrect answers provided by the user.
 |===
 
-=== Game Collection
+### Game Collection
 Stores each game session played by a user.
 
 [cols="2,3"]
@@ -69,7 +67,7 @@ Stores each game session played by a user.
 |Final score achieved by the user in the game.
 |===
 
-=== Round Collection
+### Round Collection
 Stores individual rounds within a game session.
 
 [cols="2,3"]
@@ -95,7 +93,7 @@ Stores individual rounds within a game session.
 |Timestamp for when the user submitted the answer.
 |===
 
-=== Question Collection
+### Question Collection
 Stores individual questions for the quiz game.
 
 [cols="2,3"]
@@ -133,7 +131,7 @@ Stores individual questions for the quiz game.
 |Reference to the QuestionBatch collection (batchId).
 |===
 
-=== QuestionBatch Collection
+### QuestionBatch Collection
 Groups questions generated from an external data source.
 
 [cols="2,3"]
@@ -147,7 +145,7 @@ Groups questions generated from an external data source.
 |Timestamp for when the batch of questions was generated.
 |===
 
-=== HintLog Collection
+### HintLog Collection
 (Optional) Stores hints provided by an AI model for each question.
 
 [cols="2,3"]
@@ -167,9 +165,9 @@ Groups questions generated from an external data source.
 |Timestamp for when the hint was generated.
 |===
 
-== Database Schema
+## Database Schema
 
-image::databaseSchema.png["Database schema"]
+![Database schema](https://github.com/Arquisoft/wichat_en1b/blob/master/docs/images/databaseSchema.png)
 
 == DBML Code
 
