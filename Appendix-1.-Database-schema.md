@@ -5,7 +5,7 @@
 
 - **Primary Keys:** All primary key fields (`_id`) use MongoDB’s native ObjectId.
 - **Date Fields:** Dates are stored as BSON Date objects.
-- **Array Fields:** List-type data (e.g., distractors) are stored as arrays.
+- **Array Fields:** List-type data are stored as arrays.
 - **Document Model:** Collections are separated for clarity.
 - **Referential Integrity:** References are maintained at the application level, as MongoDB does not enforce foreign key constraints.
 
