@@ -15,3 +15,8 @@ Welcome to the wichat_en1b wiki!
 ## Database schema
 ![Database schema](https://github.com/Arquisoft/wichat_en1b/blob/master/docs/images/databaseSchema.png)
 [See detailed schema](https://github.com/Arquisoft/wichat_en1b/wiki/Appendix-1.-Database-schema)
+
+## LLMs Comparison
+After discussing it, we have decided to use Empathy as our LLM model.
+
+The prons and cons list of each LLM model can be consulted [here](https://github.com/Arquisoft/wichat_en1b/wiki/Appendix-2.-LLMs-Comparison)
