@@ -35,12 +35,13 @@ Stores user accounts and aggregated gameplay statistics.
 
 ---
 
-### Game Subdocument
+### Game Collection
 
-Embedded within User documents, tracks individual sessions.
+Tracks individual sessions.
 
 | Field | Type | Description |
 |-------|------|-------------|
+| `_id` | ObjectId [pk] | Auto-generated unique identifier |
 | `gameType` | String | Enum: ['classical', 'suddenDeath', 'timeTrial', 'qod', 'custom'] |
 | `questionsAnswered` | Integer | Questions attempted (default: 0) |
 | `correctAnswers` | Integer | Correct responses (default: 0) |
@@ -51,12 +52,13 @@ Embedded within User documents, tracks individual sessions.
 
 ---
 
-### Visit Subdocument
+### Visit Collection
 
 Embedded within User documents, tracks profile visitors.
 
 | Field | Type | Description |
 |-------|------|-------------|
+| `_id` | ObjectId [pk] | Auto-generated unique identifier |
 | `visitorUsername` | String | Required visitor identifier |
 | `visitDate` | Date | Auto-generated timestamp |
 
@@ -106,7 +108,7 @@ Table User {
   passwordHash varchar
   image varchar
   registrationDate datetime
-  gamesPlayed int
+  gamesPlayed [ref: > Game._id]
   questionsAnswered int
   correctAnswers int
   incorrectAnswers int
@@ -114,6 +116,7 @@ Table User {
 }
 
 Table Game {
+  _id ObjectId [pk]
   gameType varchar
   questionsAnswered int
   correctAnswers int
@@ -124,6 +127,7 @@ Table Game {
 }
 
 Table Visit {
+  _id ObjectId [pk]
   visitorUsername varchar
   visitDate datetime
 }
@@ -152,6 +156,5 @@ Enum GameType {
   custom
 }
 
-Ref: User.games > Game
 Ref: User.profileVisits > Visit
 ```
