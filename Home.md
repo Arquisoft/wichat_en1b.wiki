@@ -11,6 +11,7 @@ Welcome to the wichat_en1b wiki!
 - [07-Minutes Session](https://github.com/Arquisoft/wichat_en1b/wiki/07-%E2%80%90-Minutes-Session) (24/03/2025)
 - [08-Minutes Session](https://github.com/Arquisoft/wichat_en1b/wiki/08-%E2%80%90-Minutes-Session) (31/03/2025)
 - [09-Minutes Session](https://github.com/Arquisoft/wichat_en1b/wiki/09-%E2%80%90-Minutes-Session) (07/04/2025)
+- [10-Minutes Session](https://github.com/Arquisoft/wichat_en1b/wiki/10-%E2%80%90-Minutes-Session) (21/04/2025)
 
 ## Database schema
 ![Database schema](https://github.com/Arquisoft/wichat_en1b/blob/master/docs/images/databaseSchema.png)
