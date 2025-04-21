@@ -50,12 +50,12 @@ Assign each agreed term to each member of the group.
    - Sudden death -> Mario
    - Time trial -> Mario
    - QOD -> Mario
-- Explore recover password -> 
-- Additional use for the LLM -> 
-- Improve E2E testing -> 
+- Explore recover password -> Saúl
+- Additional use for the LLM -> Alberto
+- Improve E2E testing -> Fernando
 - Document the gateway -> All
 - Explore how to internatinalize the app -> Raúl
 - Revise frontend tests -> Mario
-- Create a footer -> 
-- Create a view for ended games -> 
+- Create a footer -> Alberto
+- Create a view for ended games -> Fernando
 - Explore how to allow registering with google
