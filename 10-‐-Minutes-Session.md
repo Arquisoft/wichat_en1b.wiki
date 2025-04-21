@@ -57,5 +57,5 @@ Assign each agreed term to each member of the group.
 - Explore how to internatinalize the app -> Raúl
 - Revise frontend tests -> Mario
 - Create a footer -> 
-- Create a view for ended games -> Mario
+- Create a view for ended games -> 
 - Explore how to allow registering with google
