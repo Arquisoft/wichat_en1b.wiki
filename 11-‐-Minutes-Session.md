@@ -1,17 +1,18 @@
 🕒 Date
 28/04/2025
 
-👥 Participants
+## 👥 Participants
 - Raúl Antuña Suárez
 - Alberto Cuervo Arias
 - Mario Orviz Viesca
 - Saúl Martín Fernández
 - Fernando Sutil Fernández
-✅ Agreements taken for next session
+
+## ✅ Agreements taken for next session
 - Refactor of question view
 - Fix webapp testing
 - Close Every major issue before 02/05
-📘 State of tasks
+## 📘 State of tasks
 - Explore recover password (NOT DONE)
 - Additional use (example: random fiendly message like "You are on fire!") (NOT DONE)
 - E2E test (IN PROGRESS)
@@ -28,7 +29,7 @@
 - Create a footer (IN PROGRESS)
 - Create a view for ended games (IN PROGRESS)
 - Explore how to allow registering with google (IN PROGRESS)
-📊 Decisions taken
+## 📊 Decisions taken
 - Refactor of question view -> Mario Orviz Viesca
 - Fix webapp testing -> All
 - Close Every major issue before 02/05
