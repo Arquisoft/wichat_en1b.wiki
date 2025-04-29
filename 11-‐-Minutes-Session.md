@@ -17,7 +17,7 @@
 - Additional use (example: random fiendly message like "You are on fire!") (NOT DONE)
 - E2E test (IN PROGRESS)
 - Document new endpoints (IN PROGRESS)
-- Improve leaderboard view (IN PROGRESS)
+- Improve leaderboard view (DONE)
 - Implementation new game modes:
 - Sudden death (IN PROGRESS)
 - Time trial (IN PROGRESS)
