@@ -21,7 +21,6 @@ Stores user accounts and aggregated gameplay statistics.
 |-------|------|-------------|
 | `_id` | ObjectId [pk] | Auto-generated unique identifier |
 | `username` | String [unique] | Required unique identifier |
-| `email` | String | Optional email address |
 | `passwordHash` | String | Required hashed password |
 | `image` | String | Profile picture URL |
 | `registrationDate` | Date | Auto-generated creation timestamp |
@@ -42,7 +41,8 @@ Tracks individual sessions.
 | Field | Type | Description |
 |-------|------|-------------|
 | `_id` | ObjectId [pk] | Auto-generated unique identifier |
-| `gameType` | String | Enum: ['classical', 'suddenDeath', 'timeTrial', 'qod', 'custom'] |
+| `username` | String | Required username of the user that played the game |
+| `gameType` | String | Enum: ['classical', 'suddenDeath', 'timeTrial', 'qod' 'custom'] |
 | `questionsAnswered` | Integer | Questions attempted (default: 0) |
 | `correctAnswers` | Integer | Correct responses (default: 0) |
 | `incorrectAnswers` | Integer | Incorrect responses (default: 0) |
@@ -81,14 +81,43 @@ Stores Wikidata entities for question generation.
 
 ### Question Collection
 
-Core quiz questions and answers.
+Core quiz questions.
 
 | Field | Type | Description |
 |-------|------|-------------|
 | `_id` | ObjectId [pk] | Auto-generated identifier |
-| `question` | String | Required question text |
+| `imageType` | String | Required image type |
+| `relation` | String | Required relation to the question ('its an', 'relates to'...) |
+| `topic` | String | Required topic of the question |
 | `images` | String[] | Required image URLs |
 | `correctOption` | String | Required correct answer |
+
+---
+
+### Answer Collection
+
+Actual user answers for the quizz.
+
+| Field | Type | Description |
+|-------|------|-------------|
+| `_id` | ObjectId [pk] | Auto-generated identifier |
+| `questionId` | ObjectId | Required identifier of the related question |
+| `username` | String | Required username of the user that answered |
+| `answer` | String | Required user answer |
+| `isCorrect` | Boolean | Required field to indicate whether the user answer was correct or not |
+| `correctOption` | String | Required actual correct answer |
+
+---
+
+### Question of the Day Collection
+
+Small collection to store the questions of the day.
+
+| Field | Type | Description |
+|-------|------|-------------|
+| `_id` | ObjectId [pk] | Auto-generated identifier |
+| `questionId` | ObjectId | Required identifier of the related question |
+| `date` | Date | Required timestamp to mark the date of the question |
 
 ---
 
@@ -104,20 +133,21 @@ Core quiz questions and answers.
 Table User {
   _id ObjectId [pk]
   username varchar [unique]
-  email varchar
   passwordHash varchar
   image varchar
   registrationDate datetime
-  gamesPlayed [ref: > Game._id]
+  gamesPlayed varchar[]
   questionsAnswered int
   correctAnswers int
   incorrectAnswers int
+  profileVisits varchar[]
   totalVisits int
 }
 
 Table Game {
   _id ObjectId [pk]
-  gameType varchar
+  username varchar
+  gameType GameType
   questionsAnswered int
   correctAnswers int
   incorrectAnswers int
@@ -128,7 +158,7 @@ Table Game {
 
 Table Visit {
   _id ObjectId [pk]
-  visitorUsername varchar
+  visitorUsername varchar [ref : > User.username]
   visitDate datetime
 }
 
@@ -143,9 +173,26 @@ Table WikidataItem {
 
 Table Question {
   _id ObjectId [pk]
-  question varchar
+  imageType varchar
+  relation varchar
+  topic varchar
   images varchar[]
   correctOption varchar
+}
+
+Table Answer {
+  _id ObjectId [pk]
+  questionId ObjectId [ref : > Question._id]
+  username varchar
+  answer varchar
+  isCorrect boolean
+  correctOption varchar
+}
+
+Table QuestionOfDay {
+  _id ObjectId [pk]
+  questionId ObjectId [ref : > Question._id]
+  date datetime
 }
 
 Enum GameType {
@@ -156,5 +203,7 @@ Enum GameType {
   custom
 }
 
-Ref: User.profileVisits > Visit
+Ref : User.gamesPlayed > Game._id
+Ref : User.profileVisits > Visit._id
+
 ```
